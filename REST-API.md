@@ -1,18 +1,18 @@
-*getOffenePruefungenFuerBewerber
-*getAbgeschlossenePruefungenFuerBewerber
-*getPruefungen
-*getBewerber
-*getTest
+* getOffenePruefungenFuerBewerber
+* getAbgeschlossenePruefungenFuerBewerber
+* getPruefungen
+* getBewerber
+* getTest
 
-*createTest
-*createBewerber
-*createPruefung
-*createEmail
+* createTest
+* createBewerber
+* createPruefung
+* createEmail
 
-*updateTest
-*updateBewerber
-*updatePreufung
-*updateEmail
+* updateTest
+* updateBewerber
+* updatePreufung
+* updateEmail
 
-*deleteBewerber
-*deletePruefung
+* deleteBewerber
+* deletePruefung
