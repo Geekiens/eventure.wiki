@@ -1,3 +1,3 @@
-Name des Datenbankschema assessment
-Nutzer und Passwort: root
-Port: 3306
+Name des Datenbankschema assessment  
+Nutzer und Passwort: root  
+Port: 3306  
